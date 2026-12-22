@@ -1,0 +1,8 @@
+{
+  "name": "pyaudio-deps",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "portaudio"
+  ],
+  "builtin-baseline": "d07e37a8b507a250a09696253b41e1a82df0240e"
+}

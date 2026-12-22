@@ -2,11 +2,11 @@ import random
 
 def check_guess(num,ans):
     if num == ans:
-        return 0
+        return 0 # same
     elif num < ans:
-        return 1
+        return 1 # higher
     else:
-        return -1
+        return -1 #lower
 def main():
     ans = random.randint(1,1000)
     count = 0
